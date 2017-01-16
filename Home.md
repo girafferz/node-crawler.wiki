@@ -1,2 +1,3 @@
-https://github.com/aadsm/jschardet
-https://github.com/bnoordhuis/node-iconv
+- https://github.com/aadsm/jschardet
+- https://github.com/bnoordhuis/node-iconv
+- http://mamewaza.com/support/blog/alternative-to-Google-Feed-API.html
